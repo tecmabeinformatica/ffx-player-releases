@@ -6,20 +6,22 @@ Instaladores oficiais do FFX Player para Windows.
 
 ## Versão atual
 
-### FFX Player 1.0.79
+### FFX Player 1.0.82
 
-[Baixar o instalador 1.0.79](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.79/FFXPlayer-Setup-1.0.79.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
+[Baixar o instalador 1.0.82](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.82/FFXPlayer-Setup-1.0.82.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
 
 - Plataforma: Windows x64.
 - Sistemas: Windows 10 versão 2004 ou superior e Windows 11.
 - Instalação: Inno Setup 6, pacote independente do .NET Runtime.
-- SHA-256: `0E37042E4D0312191ACF4A0E3C8EF443FAAD47F13FA20AE23DFCAA3C44670B9B`
+- SHA-256: `AC078EF5CC8E4169E45F7C4713C9DB5E16A5AA01DE455AB7C75A6CB983A24883`
 
-## Novidades da versão 1.0.79
+## Novidades da versão 1.0.82
 
-- Clique com o botão direito sobre o vídeo e escolha **Capturar tela** durante a reprodução ou com o vídeo pausado.
-- O player salva o quadro em PNG, sem controles ou legendas, em **Imagens → FFX Player** e exibe uma confirmação.
-- A opção fica oculta ao reproduzir músicas, inclusive as que têm capa incorporada.
+O novo preset **Vinil** suaviza os graves mais profundos e os agudos, com um leve realce nos médios-graves. Selecione-o no equalizador para ouvir apenas essa curva.
+
+Para adicionar chiado e estalos, abra **Configurações → Efeitos de áudio** e marque **Simular ruído de vinil**. O efeito funciona com qualquer preset, inclusive **Personalizado**, ou com o equalizador desligado.
+
+O ruído vem desligado por padrão. A intensidade inicial é de 50% e pode ser ajustada de 0% a 100%. O player salva suas escolhas e suspende o efeito enquanto o pass-through de áudio estiver ativado.
 
 ## Principais recursos
 
@@ -30,6 +32,7 @@ Instaladores oficiais do FFX Player para Windows.
 - Tela cheia com controles ocultados automaticamente, inclusive em configurações com vários monitores.
 - Seleção de áudio, legendas, proporção e velocidade.
 - Equalizador de 10 bandas com presets.
+- Preset Vinil e efeito independente de chiado e estalos com intensidade ajustável.
 - Pass-through de áudio e fallback para formatos incompatíveis.
 - Indicador de áudio multicanal com confirmação visual da capacidade da saída e dos canais efetivamente reproduzidos.
 - Retomada de vídeos longos.
@@ -47,7 +50,7 @@ Instaladores oficiais do FFX Player para Windows.
 
 ## Instalação
 
-1. Baixe `FFXPlayer-Setup-1.0.79.exe`.
+1. Baixe `FFXPlayer-Setup-1.0.82.exe`.
 2. Execute o instalador.
 3. Se desejar, marque a opção final para abrir as configurações de aplicativos padrão do Windows.
 
