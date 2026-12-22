@@ -6,25 +6,25 @@ Instaladores oficiais do FFX Player para Windows.
 
 ## Versão atual
 
-### FFX Player 1.0.78
+### FFX Player 1.0.79
 
-[Baixar o instalador 1.0.78](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.78/FFXPlayer-Setup-1.0.78.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
+[Baixar o instalador 1.0.79](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.79/FFXPlayer-Setup-1.0.79.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
 
 - Plataforma: Windows x64.
 - Sistemas: Windows 10 versão 2004 ou superior e Windows 11.
 - Instalação: Inno Setup 6, pacote independente do .NET Runtime.
-- SHA-256: `5836F03FDE773A44631B1061BC2C616B82474B87840EE9FD8F0502E8F61BDC37`
+- SHA-256: `0E37042E4D0312191ACF4A0E3C8EF443FAAD47F13FA20AE23DFCAA3C44670B9B`
 
-## Novidades da versão 1.0.78
+## Novidades da versão 1.0.79
 
-- O pass-through é reinicializado corretamente independentemente da ordem entre selecionar a saída e ativar o recurso.
-- Trocar a saída, a faixa de áudio ou retornar à velocidade normal reaplica a verificação de compatibilidade e o fallback para PCM.
-- O indicador de áudio permanece visível para formatos codificados e faixas multicanal.
-- Azul confirma pass-through compatível ou todos os canais preservados; laranja informa conversão, redução para PCM ou compatibilidade ainda não confirmada.
+- Clique com o botão direito sobre o vídeo e escolha **Capturar tela** durante a reprodução ou com o vídeo pausado.
+- O player salva o quadro em PNG, sem controles ou legendas, em **Imagens → FFX Player** e exibe uma confirmação.
+- A opção fica oculta ao reproduzir músicas, inclusive as que têm capa incorporada.
 
 ## Principais recursos
 
 - Reprodução universal de áudio e vídeo com libmpv.
+- Captura de quadros de vídeo em PNG pelo menu do botão direito.
 - Playlist, sequência automática da pasta, shuffle e repeat.
 - Mini player persistente.
 - Tela cheia com controles ocultados automaticamente, inclusive em configurações com vários monitores.
@@ -47,7 +47,7 @@ Instaladores oficiais do FFX Player para Windows.
 
 ## Instalação
 
-1. Baixe `FFXPlayer-Setup-1.0.78.exe`.
+1. Baixe `FFXPlayer-Setup-1.0.79.exe`.
 2. Execute o instalador.
 3. Se desejar, marque a opção final para abrir as configurações de aplicativos padrão do Windows.
 
