@@ -6,14 +6,20 @@ Instaladores oficiais do FFX Player para Windows.
 
 ## Versão atual
 
-### FFX Player 1.0.82
+### FFX Player 1.0.83
 
-[Baixar o instalador 1.0.82](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.82/FFXPlayer-Setup-1.0.82.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
+[Baixar o instalador 1.0.83](https://github.com/tecmabeinformatica/ffx-player-releases/releases/download/v1.0.83/FFXPlayer-Setup-1.0.83.exe) · [Ver a release mais recente](https://github.com/tecmabeinformatica/ffx-player-releases/releases/latest)
 
 - Plataforma: Windows x64.
 - Sistemas: Windows 10 versão 2004 ou superior e Windows 11.
 - Instalação: Inno Setup 6, pacote independente do .NET Runtime.
-- SHA-256: `AC078EF5CC8E4169E45F7C4713C9DB5E16A5AA01DE455AB7C75A6CB983A24883`
+- SHA-256: `59B8254F7B1BD96C241E4F7E1BE950BD974197EF82DC79F476B023E1FF97F271`
+
+## Novidades da versão 1.0.83
+
+Com a janela do FFX Player ativa, pressione **Espaço** para pausar ou retomar a reprodução, mesmo quando o botão de abrir arquivo estiver em foco. Para abrir um arquivo, use **A** ou **Ctrl+O**. As teclas multimídia continuam funcionando em segundo plano.
+
+Para controlar a reprodução com o mouse, abra **Configurações → Reprodução** e marque **Pausar ou retomar ao clicar no vídeo**. A opção vem desativada e o player salva sua escolha. O clique duplo continua alternando a tela cheia sem interromper a reprodução.
 
 ## Novidades da versão 1.0.82
 
@@ -26,6 +32,7 @@ O ruído vem desligado por padrão. A intensidade inicial é de 50% e pode ser a
 ## Principais recursos
 
 - Reprodução universal de áudio e vídeo com libmpv.
+- Pausa e retomada com Espaço ou, opcionalmente, com um clique no vídeo.
 - Captura de quadros de vídeo em PNG pelo menu do botão direito.
 - Playlist, sequência automática da pasta, shuffle e repeat.
 - Mini player persistente.
@@ -50,7 +57,7 @@ O ruído vem desligado por padrão. A intensidade inicial é de 50% e pode ser a
 
 ## Instalação
 
-1. Baixe `FFXPlayer-Setup-1.0.82.exe`.
+1. Baixe `FFXPlayer-Setup-1.0.83.exe`.
 2. Execute o instalador.
 3. Se desejar, marque a opção final para abrir as configurações de aplicativos padrão do Windows.
 
